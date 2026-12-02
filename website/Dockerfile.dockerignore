@@ -1,0 +1,13 @@
+# Applies to `docker build -f website/Dockerfile .` (context = repo root)
+**/node_modules
+**/.next
+.git
+**/.env*
+!**/.env.example
+**/*.pdf
+**/*.pptx
+**/*.log
+**/npm-debug.log*
+.claude
+website/.claude
+website/coverage

@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+<head><title>Cloud Computing &amp;#x2013; Part 2</title></head>
+<body>
+  <outline text="Cloud Computing &amp;#x2013; Part 2">
+    <outline text="Virtualization">
+      <outline text="What &amp;#x2013; creating a software-based (virtual) version of a server, desktop, storage, OS or network"/>
+      <outline text="Started in the 1960s &amp;#x2013; logically dividing mainframe resources"/>
+      <outline text="Why needed">
+        <outline text="Reduced capital &amp; operating costs"/>
+        <outline text="Minimal downtime (fault tolerance)"/>
+        <outline text="Higher IT productivity &amp; efficiency"/>
+        <outline text="Faster provisioning of apps &amp; resources"/>
+        <outline text="Business continuity &amp; disaster recovery"/>
+        <outline text="Simpler data center management"/>
+        <outline text="Software-defined data center"/>
+      </outline>
+      <outline text="Types &amp;#x2013; Trick &amp;#x2192; SANDS">
+        <outline text="Server"/>
+        <outline text="Application"/>
+        <outline text="Network"/>
+        <outline text="Desktop"/>
+        <outline text="Storage"/>
+      </outline>
+      <outline text="Traditional vs Virtualized network infrastructure"/>
+    </outline>
+    <outline text="Hypervisor">
+      <outline text="What">
+        <outline text="Software that makes virtualization possible"/>
+        <outline text="Abstracts the OS from physical hardware"/>
+        <outline text="Separates CPU, RAM, network cards from the VMs"/>
+        <outline text="Host machine &amp;#x2192; runs hypervisor; Guest VMs &amp;#x2192; run on top"/>
+        <outline text="A VM can&amp;apos;t tell it isn&amp;apos;t on physical hardware"/>
+      </outline>
+      <outline text="Type 1 (bare metal)">
+        <outline text="VMware ESXi"/>
+        <outline text="Microsoft Hyper-V"/>
+        <outline text="Oracle VM"/>
+        <outline text="Used in production &amp;#x2013; low overhead"/>
+      </outline>
+      <outline text="Type 2 (hosted)">
+        <outline text="Oracle VirtualBox"/>
+        <outline text="VMware Workstation"/>
+        <outline text="Microsoft Virtual PC"/>
+        <outline text="Low cost, easy install &amp;#x2013; e.g. education, labs"/>
+      </outline>
+      <outline text="Benefits">
+        <outline text="Data replication"/>
+        <outline text="Desktop virtualization"/>
+        <outline text="Management"/>
+        <outline text="Easy &amp; fast deployment"/>
+      </outline>
+    </outline>
+    <outline text="Grid Computing">
+      <outline text="Distributed architecture combining resources from many computers in different locations for a common task"/>
+      <outline text="Trick &amp;#x2192; G.R.I.D">
+        <outline text="Global collaboration"/>
+        <outline text="Resource utilization"/>
+        <outline text="Infrastructure (network + middleware)"/>
+        <outline text="Distributed processing"/>
+      </outline>
+      <outline text="Performs complex computations"/>
+      <outline text="Types &amp;#x2013; Trick &amp;#x2192; SCCD">
+        <outline text="Service grid"/>
+        <outline text="Computational grid"/>
+        <outline text="Cloud grid"/>
+        <outline text="Desktop grid"/>
+      </outline>
+    </outline>
+    <outline text="Cloud vs Grid">
+      <outline text="Cloud Computing">
+        <outline text="Client&amp;#x2013;server"/>
+        <outline text="Centralized management system (CMS)"/>
+        <outline text="Resources used centrally"/>
+        <outline text="High accessibility (standard protocols)"/>
+        <outline text="Pay-per-use / pay-as-you-go"/>
+        <outline text="IaaS, PaaS, SaaS"/>
+      </outline>
+      <outline text="Grid Computing">
+        <outline text="Distributed"/>
+        <outline text="Distributed management system (DMS)"/>
+        <outline text="Resources used collaboratively"/>
+        <outline text="Low accessibility (grid middleware needed)"/>
+        <outline text="Collaborative &amp;#x2013; no pay-out by users"/>
+        <outline text="Distributed computing &amp; distributed information"/>
+      </outline>
+    </outline>
+    <outline text="Video Conference Tools">
+      <outline text="Zoom"/>
+      <outline text="Microsoft Teams"/>
+      <outline text="Webex Meetings"/>
+      <outline text="Google Meet"/>
+      <outline text="GoToMeeting"/>
+      <outline text="Skype"/>
+    </outline>
+    <outline text="ERP (Enterprise Resource Planning)">
+      <outline text="Key features">
+        <outline text="Integrated database"/>
+        <outline text="Modular architecture"/>
+        <outline text="Real-time data access"/>
+        <outline text="Business process automation"/>
+        <outline text="Reporting &amp; analytics"/>
+        <outline text="CRM"/>
+        <outline text="Supply chain management"/>
+      </outline>
+    </outline>
+    <outline text="Cloud Job Roles">
+      <outline text="Trick &amp;#x2192; AES DPS"/>
+      <outline text="Architect"/>
+      <outline text="Engineer"/>
+      <outline text="Security"/>
+      <outline text="DevOps"/>
+      <outline text="Product Manager"/>
+      <outline text="Support Engineer"/>
+    </outline>
+    <outline text="Authentication">
+      <outline text="Verifying the identity of a user, device or system"/>
+      <outline text="Methods">
+        <outline text="Username &amp; password"/>
+        <outline text="Multi-Factor Authentication (MFA)"/>
+        <outline text="Biometric"/>
+        <outline text="Tokens"/>
+      </outline>
+    </outline>
+    <outline text="Authorization">
+      <outline text="Deciding what an authenticated user may do"/>
+      <outline text="Which resources / actions are permitted"/>
+      <outline text="Access Control Lists (ACLs)"/>
+      <outline text="Role-Based Access Control (RBAC)"/>
+      <outline text="Policies"/>
+    </outline>
+  </outline>
+</body>
+</opml>
