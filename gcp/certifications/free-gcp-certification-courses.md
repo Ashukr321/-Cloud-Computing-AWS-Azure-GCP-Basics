@@ -52,6 +52,7 @@ Google runs cohort-based **Get Certified** programs (e.g. the GEAR Get Certified
 
 - **freeCodeCamp.org** - long, free prep courses for *Associate Cloud Engineer*, *Cloud Digital Leader* and *Professional Cloud Architect*. Search "freeCodeCamp Google Cloud Associate Cloud Engineer".
 - **Google Cloud Tech** channel - official short videos on every service, plus series like "Google Cloud in a minute".
+- Full list with links and a watch order: [YouTube for learning GCP](../learning-resources/youtube-for-learning-gcp.md).
 
 ### 5. Coursera (audit for free)
 
