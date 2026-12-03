@@ -30,3 +30,11 @@ body {
 [cmdk-group-heading] {
     @apply px-3 pt-3 pb-1 text-[11px] font-medium tracking-wider text-zinc-500 uppercase;
 }
+
+/* GitHub-style centered badge rows (README) stay on one line instead of stacking */
+p[align="center"] {
+    @apply flex flex-wrap justify-center gap-1.5;
+}
+p[align="center"] img {
+    @apply my-0 inline-block;
+}
