@@ -2,7 +2,7 @@
 
 **Google Cloud Platform (GCP)** is Google's public cloud: the same global network and data centers that run Search, Gmail and YouTube, rented out as on-demand services. You pay only for what you use, billed per second for most compute, and manage everything from the **Google Cloud Console**, the `gcloud` CLI or APIs.
 
-These notes cover the basics: what GCP is, how it is organized, how it compares to AWS, and how to open an account. Start with [Create a GCP account](./01_Getting_Started/00-create-a-gcp-account.md).
+These notes cover the basics: what GCP is, how it is organized, how it compares to AWS, and how to open an account. Start with [Create a GCP account](./01_Getting_Started/00-create-a-gcp-account.md). To learn what you can run at no cost, see [GCP free tier services](./gcp-free-tier-services/gcp-free-tier-services.md). To prepare for a certification, see [Free GCP certification courses](./certifications/free-gcp-certification-courses.md).
 
 ## What GCP offers
 
