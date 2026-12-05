@@ -2,7 +2,40 @@
 
 The **Google Cloud Console** at <https://console.cloud.google.com> is the web interface for Google Cloud. Everything you can do with the `gcloud` CLI or the APIs (create VMs, buckets, databases, set IAM, check billing) you can also do here by clicking. It is the AWS Management Console of GCP.
 
-## What you see when you open it
+## The Console UI: the layout of the screen
+
+Every Console page has the same frame, so once you know it you can find your way around any service. A simplified sketch:
+
+```text
++---------------------------------------------------------------------------+
+| (1) =  Google Cloud  [my-project v]  [Search (/) ......]  >_  !  ?  :  @  |
++----------------+----------------------------------------------------------+
+| (2) Compute    | (3) VM instances   [+ CREATE INSTANCE] [REFRESH] [> # x] |
+|     Engine     | -------------------------------------------------------- |
+| > VM instances | (4) [INSTANCES] [OBSERVABILITY] [INSTANCE SCHEDULES]     |
+|   Instance     | -------------------------------------------------------- |
+|   templates    | (5) Filter: Enter property name or value                 |
+|   Disks        | (6) [ ] Status  Name     Zone           External IP      |
+|   Snapshots    |     [ ]  OK     web-1    asia-south1-a  34.93.x.x   :    |
+|   Images       |     [ ]  STOP   test-vm  asia-south1-b  -           :    |
+|   ...          |                                                          |
++----------------+----------------------------------------------------------+
+```
+
+Key to the symbols: `=` navigation menu (☰), `v` project picker, `>_` Cloud Shell, `!` notifications (bell), `?` help, `:` settings and more, `@` your account. In the action bar `>` start, `#` stop, `x` delete; `:` at the end of a row opens quick actions.
+
+1. **Top bar**: always visible, the same on every page (see the table below).
+2. **Service side menu**: the sub-pages of the product you are in. For Compute Engine: *VM instances, Instance templates, Disks, Snapshots, Images*... It changes when you switch products from ☰.
+3. **Page header and action bar**: the page title plus buttons that act on it: **CREATE**, **REFRESH**, and actions like *Start, Stop, Reset, Delete* that become active when you tick a row.
+4. **Tabs**: split one page into views of the same thing (explained in the next section).
+5. **Filter bar**: type a property (`name:web`, `zone:asia-south1-a`, `labels.env:dev`) to narrow the list.
+6. **Resource list**: one row per resource. Click the **name** to open its details page; use the **⋮** at the end of a row for quick actions (SSH, edit, delete); use the column picker (▥) to show more columns.
+
+Click a resource name and you get a **details page**: a header with actions (**EDIT**, **DELETE**, **SSH**...), then tabs, then the settings shown in sections. Click **EDIT** to change them, then **SAVE** at the bottom.
+
+When creating something, the **create form** opens with a **summary panel** on the right that shows the **estimated monthly cost**, and an **EQUIVALENT CODE** button that shows the same request as `gcloud`, REST or Terraform.
+
+### The top bar, item by item
 
 | Area | Where | What it does |
 |---|---|---|
@@ -13,6 +46,29 @@ The **Google Cloud Console** at <https://console.cloud.google.com> is the web in
 | **Notifications (🔔)** | Top-right | Progress of long operations (VM creation, API enabling) and errors. |
 | **Help, settings, account** | Top-right | Docs, console preferences (language, start page), and which Google account you are signed in with. |
 | **Dashboard / Welcome page** | Home | Project info (name, **ID**, number), resources, billing estimate, API traffic, and quick links. |
+
+## Tabs: what they are and where you meet them
+
+A **tab** is a row of labels under the page title (`DETAILS | OBSERVABILITY | LOGS`...). All tabs on a page belong to the **same resource or list**; each one shows a different side of it. Switching tabs does not change project or lose your work, and the tab name is in the URL, so you can bookmark or share a specific tab.
+
+Tab names change a little as Google updates the Console, but the pattern stays the same:
+
+| Page | Common tabs | What each is for |
+|---|---|---|
+| **Home / Welcome** | *Dashboard*, *Activity*, *Recommendations* | **Dashboard**: cards with project info, resources, billing and API traffic. **Activity**: who created, changed or deleted what, and when. **Recommendations**: cost, security and performance suggestions. |
+| **Compute Engine → VM instances** (list) | *Instances*, *Observability*, *Instance schedules* | **Instances**: the list of VMs. **Observability**: CPU, network and disk charts for all VMs. **Instance schedules**: auto start/stop times. |
+| **A VM's details page** | *Details*, *Observability*, *OS info*, *Screenshot* | **Details**: machine type, disks, network, IPs, labels. **Observability**: this VM's metrics. **OS info**: OS version and patches. **Screenshot**: what the VM's screen shows, useful when it will not boot. |
+| **Cloud Storage → a bucket** | *Objects*, *Configuration*, *Permissions*, *Protection*, *Lifecycle*, *Observability* | **Objects**: browse, upload, download files. **Configuration**: location, storage class. **Permissions**: who can access it, public access. **Protection**: versioning, retention. **Lifecycle**: auto-delete or change class after N days. **Observability**: requests and size. |
+| **IAM & Admin → IAM** | *View by principals*, *View by roles* | **By principals**: each user/group/service account and its roles. **By roles**: each role and who has it. Use *Grant access* to add a member. |
+| **APIs & Services → an API** | *Metrics*, *Quotas & system limits*, *Credentials* | **Metrics**: request count, errors, latency. **Quotas**: limits and usage. **Credentials**: keys and service accounts for this API. |
+| **Cloud Run → a service** | *Metrics*, *Logs*, *Revisions*, *Networking*, *Security*, *YAML* | **Revisions**: each deployed version and how traffic is split. **YAML**: the full service definition. |
+| **Cloud Shell** | Terminal tabs (**+** to add) and **Open Editor** | Several shells side by side, and a VS Code-style editor for files in your Cloud Shell home. |
+
+Tips for tabs:
+
+- **Observability** and **Logs** tabs are the first place to look when something is slow or broken.
+- **Permissions** tabs on a bucket, VM or service account show access **for that one resource**; the **IAM** page shows access for the whole project.
+- Open a second **browser tab** (middle-click any link) to compare two resources or two projects at once; each browser tab keeps its own selected project.
 
 ## Key pages to know
 
